@@ -50,4 +50,4 @@ A few notes:
 
 - <a href="matchsummary.html" target="_blank">Match Summary Tool</a>
 
-Click load and select the export files.
+Click load and select the export files to get the stats for one or more files.
