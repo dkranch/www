@@ -67,12 +67,12 @@
 
 <script>
 // ===== EDIT ME: team setup =====
-const DEFAULT_TEAM_NAME = '17 Red';  // starting value; editable on the page (saved in the browser)
+const DEFAULT_TEAM_NAME = '14 Black';  // starting value; editable on the page (saved in the browser)
 let TEAM_NAME = DEFAULT_TEAM_NAME;
 try { TEAM_NAME = localStorage.getItem('volleyballMatchStats:team') || DEFAULT_TEAM_NAME; } catch (e) {}
 const INITIAL_PLAYERS = [
-  'Montana', 'Divon', 'Ava', 'Lucia', 'Collette', 'Mya',
-  'Carsyn', 'Zoe', 'Rikki', 'Lexi', 'Josie', 'Maddie'
+  'Montanna', 'Divon', 'Ava', 'Lucia', 'Colette', 'Mya',
+  'Carsyn', 'Josie', 'Rikki', 'Lexie', 'Zoe', 'Maddie', 'xxx'
 ];  // up to 13 names; any blank spots become "Player N"
 // If you change this list, the saved roster is rebuilt from it (stats are cleared).
 // ===============================

@@ -11,7 +11,7 @@ Various stats for this team
 
 ## 17 Red
 Various stats for this team
-- <a href="/projects/volleyball17red.html" target="_blank">17 Red SR Tool</a>
+- <a href="/projects/volleyball/17red.html" target="_blank">17 Red SR Tool</a>
 - <a href="/projects/volleyball/matchstats17r.html" target="_blank">17 Red Match Stat Tool</a>
 - <a href="/projects/volleyball/17RedPassing.html" target="_blank">Passing stats from Practice</a>
 - <a href="/projects/volleyball/17RedScrimmage.html" target="_blank">Scrimmage Stats</a>
