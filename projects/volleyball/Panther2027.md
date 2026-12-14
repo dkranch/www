@@ -1,6 +1,7 @@
 # 2027 Season
 
-Coaching two teams
+Coaching two teams in the 2026-2027 season. Here are their various stats and tools.
+[Match Summary](/projects/volleyball/matchsummary.html)
 
 ## 14 Black
 Various stats for this team
@@ -15,5 +16,5 @@ Various stats for this team
 - <a href="/projects/volleyball/matchstats17r.html" target="_blank">17 Red Match Stat Tool</a>
 - <a href="/projects/volleyball/17RedPassing.html" target="_blank">Passing stats from Practice</a>
 - <a href="/projects/volleyball/17RedScrimmage.html" target="_blank">Scrimmage Stats</a>
-- Friendship 1 Stats
+- <a href="/projects/volleyball/friendship1_17r.html" target="_blank">Friendship 1 Stats</a>
 
